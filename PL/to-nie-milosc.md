@@ -1,0 +1,28 @@
+To nie miłość
+
+To nie miłość jeśli ciągle wymagasz,
+To nie miłość jeśli grozisz i kłamiesz,
+To nie miłość jeśli musisz udawać,
+To nie miłość jeśli kłotnie tworzyć,
+To nie miłość jeśli nie potrafisz nic w życiu ułożyć,
+To nie miłość jeśli ciągle łożyć,
+To nie miłość jak sie nie akceptujesz,
+To nie miłość jak szybkie zmiany proponujesz,
+To nie miłość gdy wszystko za pięć minut,
+To nie miłość gdy otoczenie trujesz,
+To nie miłość gdy przy kimś źle się czujesz,
+To nie miłość gdy wielu partnerów potrzebujesz,
+To nie miłość gdy tylko patrzysz na wygląd,
+To nie miłość gdy nie zauważasz duszy piękna,
+To nie miłość gdy patrzysz się w telewizor,
+To nie miłość gdy ślepo akceptujesz wszystko,
+To nie miłość gdy tylko stoisz na ziemi,
+To nie miłość gdy żałujesz coś zmienić,
+To nie miłość gdy uciekasz i ukrywasz nałogi
+To nie miłość gdy boisz się wrogów,
+To nie miłość gdy próbujesz manipulować,
+To nie miłość gdy odcinasz komunikację,
+To nie miłość gdy zazdrość wkrada się właśnie,
+Miłość sama w sobie jest nieskończona,
+Jednak jej cechy są bardzo ściśle określone,
+Jak ją spotkasz to powiesz 'o, Ona!'
